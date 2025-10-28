@@ -11,7 +11,7 @@ function App() {
  
   return (
     <>
-      <h1 style={{"textAlign":"center"}}>Gadget Inventory Management</h1>
+      <h1 style={{"textAlign":"center"}}>Dessert Menu Loader</h1>
 
       <nav style={{"display":"flex","gap":"25px","justifyContent":"space-evenly","backgroundColor":"#28a745","padding":"25px","margin":"15px","borderRadius":"18px"}}>
         <Link style={{"color":"white","textDecoration":"none","fontSize":"18px"}} to="/">Load</Link>
